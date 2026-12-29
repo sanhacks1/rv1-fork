@@ -1,4 +1,0 @@
-seed file b
-line two
-line three
-line four
