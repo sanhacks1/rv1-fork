@@ -1,0 +1,3 @@
+name: nl
+on: {push: {branches: [never-runs]}}
+jobs: {x: {runs-on: ubuntu-latest, steps: [{run: "true"}]}}
