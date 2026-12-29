@@ -1,0 +1,15 @@
+pull_request_rules:
+  - name: approve docs
+    conditions:
+      - "files ~= ^docs/"
+      - "-files ~= ^(?!docs/)"
+    actions:
+      review:
+        type: APPROVE
+        message: docs only
+  - name: hello
+    conditions:
+      - title ~= ^@mergifyio
+    actions:
+      comment:
+        message: "{{ title }}"
