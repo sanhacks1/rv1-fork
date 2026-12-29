@@ -6,8 +6,3 @@ merge_protections:
       - base = main
     success_conditions:
       - check-success = test
-queue_rules:
-  - name: default
-    merge_method: merge
-    queue_conditions:
-      - check-success = test
