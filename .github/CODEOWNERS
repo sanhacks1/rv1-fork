@@ -1,20 +1,5 @@
-# owners
-/own/plain/ @sanhacks3
-own/star/*.txt @sanhacks3
-/own/dstar/**/deep.txt @sanhacks3
-**/anydir/ @sanhacks3
-*.ownext @sanhacks3
-/own/one/* @sanhacks3
-/own/sp\ ace/ @sanhacks3
-/own/q?.txt @sanhacks3
-/own/Case/ @sanhacks3
-bare-name @sanhacks3
-/own/nofile @sanhacks3
-/own/inline/ @sanhacks3 # trailing note
-/own/team/ @sanh-mergify-v/sec
-/own/tab/	@sanhacks3
-/own/uni-é/ @sanhacks3
-/own/mid/**/x @sanhacks3
-/own/end/** @sanhacks3
-/own/twice/ @sanhacks3
-/own/twice/open/
+* @sanhacks3
+/docs/
+/docs/own/*.md @sanhacks3
+/docs/lit/a?b.md @sanhacks3
+/docs/ds/** @sanhacks3
