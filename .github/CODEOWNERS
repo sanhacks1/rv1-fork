@@ -1,6 +1,2 @@
-/src/p1/ @sanhacks3
-src/p2/ @sanhacks3
-/src/p3/** @sanhacks3
-*.p4 @sanhacks3
-/src/p5 @sanhacks3
-/src/p6/* @sanhacks3
+/.github/ @sanhacks3
+/src/ @sanhacks3
