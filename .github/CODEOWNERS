@@ -1,5 +1,2 @@
-* @sanhacks3
-/docs/
-/docs/own/*.md @sanhacks3
-/docs/lit/a?b.md @sanhacks3
-/docs/ds/** @sanhacks3
+/.github/ @sanhacks3
+/src/ @sanhacks3
