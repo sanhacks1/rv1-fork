@@ -6,3 +6,14 @@ merge_protections:
       - base = main
     success_conditions:
       - check-success = test
+  - name: cla
+    if:
+      - base ~= ^cla-
+      - label = go
+    success_conditions:
+      - "-draft"
+  - name: hold
+    if:
+      - base ~= ^cla-
+    success_conditions:
+      - label = go
